@@ -1,0 +1,15 @@
+# 虚拟环境
+venv/
+.venv/
+
+# 数据文件（根据你的实际后缀修改）
+*.parquet
+*.duckdb
+*.csv
+
+# 环境变量配置文件
+.env
+
+# Python 缓存
+__pycache__/
+*.pyc
